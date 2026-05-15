@@ -1,0 +1,1 @@
+# LP_ICT9S_Q4SkillsTest_LIPURA_DIVINE
